@@ -1,0 +1,7 @@
+Add your 3D Slicer screenshots in this folder.
+
+Suggested files:
+01-original-mri.png
+02-tumor-segmentation-overlay.png
+03-3d-tumor-model.png
+04-exported-files.png

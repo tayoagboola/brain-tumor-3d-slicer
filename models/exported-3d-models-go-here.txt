@@ -1,0 +1,2 @@
+Place exported STL or OBJ files here.
+Example: tumor_model.stl

@@ -1,0 +1,2 @@
+Place exported segmentation files here.
+Example: tumor_segmentation.nii.gz or tumor_segmentation.nrrd

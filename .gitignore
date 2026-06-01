@@ -1,0 +1,19 @@
+# Large medical imaging data
+/data/
+*.nii
+*.nii.gz
+*.nrrd
+*.dcm
+*.mrml
+*.mrb
+
+# Keep exported portfolio assets only if you intentionally want them public
+# Remove these lines if you want to upload your demo outputs
+# /models/*.stl
+# /models/*.obj
+# /segmentations/*.nii.gz
+# /segmentations/*.nrrd
+
+# OS files
+.DS_Store
+Thumbs.db
